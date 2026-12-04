@@ -4,7 +4,7 @@
 
 | ID | Escenario y pasos | Resultado esperado | Resultado obtenido / evidencia | Estado |
 | --- | --- | --- | --- | --- |
-| P01 | Iniciar el programa con la configuración de base de datos entregada. | El programa conecta usando el usuario de aplicación y muestra el menú inicial. | *Inicio de programa correto*
+| P01 | Iniciar el programa con la configuración de base de datos entregada. | El programa conecta usando el usuario de aplicación y muestra el menú inicial. | *Inicio de programa correto
 
 `evidencias/P01.png` | X Aprobada ☐ No aprobada |
 | P02 | Revisar los permisos del usuario de aplicación e intentar conectarse con él a otra base no autorizada o ejecutar una acción administrativa. | El acceso al proyecto funciona; el acceso ajeno o la acción administrativa es denegado. No se usa `root` desde el programa. | Conexión creada para app_tienda y conexión independiente correctamente creadas
